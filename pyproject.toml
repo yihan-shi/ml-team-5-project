@@ -1,0 +1,21 @@
+[project]
+name = "ml-team-5-project"
+version = "0.1.0"
+description = "2025 Fall ENGG-408 team5 project"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "scikit-learn",
+    "opencv-python",
+    "scikit-image",
+    "scipy",
+    "pillow",
+    "seaborn",
+    "imbalanced-learn",
+    "ipython",
+    "openpyxl",
+    "jupyter>=1.1.1",
+]
